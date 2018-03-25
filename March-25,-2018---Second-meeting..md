@@ -13,7 +13,7 @@ Joining modules is not a piece of meal, so we must consider how the modules shou
 
 ## Meeting notes
 
-| Priority  | task |
+| Priority  | Task |
 | ------------- | ------------- |
 | HIGH | Review **[Module 1](https://github.com/Arquisoft/Loader_i3a)**.  |
 | HIGH | Finish **[Module 3](https://github.com/Arquisoft/InciManager_i3a)**. |
